@@ -1,0 +1,19 @@
+# tenant-release-hostnames
+
+> Provision tenant subdomains and signed release assets with a typed Python workflow.
+
+## What this repository proves
+
+User outcome: A compact typed workflow for tenant DNS and release asset access.
+Use case: tenant release routing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: dns.domain.add, dns.record.upsert, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_subdomain_provision.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
